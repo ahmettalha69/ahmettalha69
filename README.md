@@ -1,6 +1,6 @@
 ### Merhaba, ben Ahmet 👋
 
-İstanbul'da son mil teslimat operasyonunda çalışıyorum: e-ticaret ve perakende markalarının siparişleri, kurye koordinasyonu, SLA takibi ve raporlama. Python'u kendi kendime öğrendim; operasyonda her gün tekrar eden işleri kodla otomatikleştiriyorum. Şu an veri analitiği ve yapay zekâ entegrasyonu tarafına yöneliyorum.
+İstanbul'da last mile teslimat operasyonunda çalışıyorum: e-ticaret ve perakende markalarının siparişleri, kurye koordinasyonu, SLA takibi ve raporlama. Python'u kendi kendime öğrendim; operasyonda her gün tekrar eden işleri kodla otomatikleştiriyorum. Şu an veri analitiği ve yapay zekâ entegrasyonu tarafına yöneliyorum.
 
 ---
 
