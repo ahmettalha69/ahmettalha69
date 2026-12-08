@@ -1,0 +1,54 @@
+### Merhaba, ben Ahmet 👋
+
+İstanbul'da son mil teslimat operasyonunda çalışıyorum: e-ticaret ve perakende markalarının siparişleri, kurye koordinasyonu, SLA takibi ve raporlama. Python'u kendi kendime öğrendim; operasyonda her gün tekrar eden işleri kodla otomatikleştiriyorum. Şu an veri analitiği ve yapay zekâ entegrasyonu tarafına yöneliyorum.
+
+---
+
+#### 🛵 [Motor çıkar mı?](https://ahmettalha69.github.io/motor-cikar-mi/)
+
+Kar ve fırtına günlerinde valilikler motokuryelerin trafiğe çıkışını yasaklıyor; duyurular 81 ayrı sitede dağınık. Bu açık kaynak sistem hepsini 15 dakikada bir tarıyor ve hangi ilde yasak ya da kar tatili olduğunu tek sayfada gösteriyor. Operasyon ekibi kullanıyor.
+
+- Türkçe resmi duyurulardan başlangıç ve bitişi çıkaran kural tabanlı ayrıştırıcı ("07.12.2026 Pazartesi 00.00 ile 08.12.2026 Salı 08.00 saatleri arasında", "ikinci bir açıklamaya kadar")
+- Valilik siteleri + haber kaynakları; resmi ve teyitsiz bilgi ayrı gösteriliyor
+- Sunucusuz: GitHub Actions + GitHub Pages, maliyeti 0 TL
+- Gerçek duyurulardan yazılmış 50+ test
+
+[Repo](https://github.com/ahmettalha69/motor-cikar-mi) · [Canlı sayfa](https://ahmettalha69.github.io/motor-cikar-mi/)
+
+#### 🧰 Operasyon için yaptıklarım
+
+İş için yazdığım araçlar; kodları paylaşılmıyor:
+
+- **Raporlama programı** (Python, pandas, openpyxl, SQLite): haftalık operasyon raporunu ~40 dakikadan ~3 dakikaya indirdi
+- **Canlı SLA takibi** (Playwright): gecikme riski olan siparişler için anlık uyarı
+- **Sipariş giriş botu**: Excel'deki siparişleri web paneline tek tek giriyor
+- **Teslimat doğrulama** (Tesseract OCR): teslim fotoğraflarından bilgiyi otomatik okuyor
+- **Kurye takip uygulaması** (React, Supabase): firmalardan paket toplayan kuryeler için mobil web uygulaması
+
+#### 🎮 Oyunlar
+
+- **Paket Yetiştir**: İstanbul sokaklarında geçen 3B mobil kurye oyunu (Godot 4, Android). Şehir, trafik ve müzik kodla üretiliyor; üç mini oyun var. Yakında Google Play'de.
+- **Ashen Katana**: Godot ile geliştirdiğim aksiyon-Metroidvania, erken aşamada.
+
+#### 🛠️ Kullandıklarım
+
+**Her gün:** Python (pandas, openpyxl, Playwright, requests, BeautifulSoup), Excel, GitHub Actions
+**Projelerde:** React, Supabase, Godot / GDScript
+**Öğreniyorum:** SQL, BigQuery, n8n; Google Cloud Associate Data Practitioner sınavına hazırlanıyorum
+
+---
+
+<details>
+<summary><b>In English</b></summary>
+
+I work in last-mile delivery operations in Istanbul for e-commerce and retail brands: order tracking, courier coordination, SLA monitoring and reporting. I'm a self-taught Python developer who automates the repetitive parts of operations, and I'm moving toward data analytics and AI integration.
+
+**Featured:** [Motor çıkar mı?](https://ahmettalha69.github.io/motor-cikar-mi/) is an open-source tracker that scans all 81 Turkish governorships every 15 minutes and shows where motorcycle couriers are banned from traffic (snow, storms) and where schools are closed. It runs serverless on GitHub Actions and Pages and is used by an operations team.
+
+**At work:** a reporting app that cut the weekly report from ~40 to ~3 minutes, live SLA alerts, an order-entry bot, OCR-based delivery confirmation, and a courier pickup tracking app.
+
+**Games:** *Paket Yetiştir*, a 3D mobile courier game set in Istanbul (Godot 4, Android, coming to Google Play), and *Ashen Katana*, an action-Metroidvania in early development.
+
+</details>
+
+[LinkedIn](https://www.linkedin.com/in/ahmettalhadeliloglu)
