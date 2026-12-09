@@ -15,6 +15,18 @@ Kar ve fırtına günlerinde valilikler motokuryelerin trafiğe çıkışını y
 
 [Repo](https://github.com/ahmettalha69/motor-cikar-mi) · [Canlı sayfa](https://ahmettalha69.github.io/motor-cikar-mi/)
 
+#### 🎣 [Rastgele İstanbul](https://ahmettalha69.github.io/rastgele-istanbul/)
+
+İstanbul'da olta atanların sabah bülteni. Sayfayı açan tek bir cevap görüyor: "Rastgele!", "Rüzgârı arkana al." ya da "Bugün evde otur."
+
+- Rüzgâr balıkçıların bildiği adlarla (Poyraz, Lodos, Karayel…); 24 saatlik ve 7 günlük görünüm
+- Yedi bilinen mera için rüzgârın kıyıya yüzünden mi, sırtından mı vurduğu
+- 14 balık için bol olduğu aylar, takım ve yem; yasal boy ve yasaklar Resmî Gazete'deki tebliğden
+- Denizcilerin eski fırtına takvimi ve tahminle karşılaştırması
+- Tamamen tarayıcıda çalışıyor: Open-Meteo'nun açık verisi, sunucu yok, maliyeti 0 TL
+
+[Repo](https://github.com/ahmettalha69/rastgele-istanbul) · [Canlı sayfa](https://ahmettalha69.github.io/rastgele-istanbul/)
+
 #### 🧰 Operasyon için yaptıklarım
 
 İş için yazdığım araçlar; kodları paylaşılmıyor:
@@ -44,6 +56,8 @@ Kar ve fırtına günlerinde valilikler motokuryelerin trafiğe çıkışını y
 I work in last-mile delivery operations in Istanbul for e-commerce and retail brands: order tracking, courier coordination, SLA monitoring and reporting. I'm a self-taught Python developer who automates the repetitive parts of operations, and I'm moving toward data analytics and AI integration.
 
 **Featured:** [Motor çıkar mı?](https://ahmettalha69.github.io/motor-cikar-mi/) is an open-source tracker that scans all 81 Turkish governorships every 15 minutes and shows where motorcycle couriers are banned from traffic (snow, storms) and where schools are closed. It runs serverless on GitHub Actions and Pages and is used by an operations team.
+
+[Rastgele İstanbul](https://ahmettalha69.github.io/rastgele-istanbul/) is a morning bulletin for Istanbul's shore anglers: wind by the old fishermen's names, which spots are sheltered today, what's running this month, and legal size limits. It runs entirely in the browser on Open-Meteo's open data.
 
 **At work:** a reporting app that cut the weekly report from ~40 to ~3 minutes, live SLA alerts, an order-entry bot, OCR-based delivery confirmation, and a courier pickup tracking app.
 
