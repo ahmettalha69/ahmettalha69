@@ -4,6 +4,18 @@
 
 ---
 
+#### 🎭 [maskeli](https://github.com/ahmettalha69/maskeli)
+
+Çalışanlar müşteri bilgisi olan Excel'leri rapor yaptırmak için ChatGPT'ye gönderiyor; KVKK açısından bu bir risk. maskeli, Türkçe belgelerdeki isim, TC, telefon, IBAN gibi kişisel verileri dosyanın biçimini bozmadan `[KISI_1]` gibi yer tutucularla değiştiriyor, yapay zekânın cevabına da gerçek değerleri geri koyuyor. Her şey bilgisayarda, internetsiz çalışıyor.
+
+- Excel, Word, PowerPoint, PDF ve CSV; formüller, biçimler ve tablolar yerinde kalıyor
+- TC, VKN, IBAN ve kart numaraları kontrol hanesiyle doğrulanıyor; "Deniz kenarı" ya da "Gül Kurusu Çay" maskelenmiyor
+- Terminal bilmeyenler için sürükle-bırak masaüstü paneli (Maskeli.exe), geliştiriciler için Python API ve komut satırı
+- Kaynakta tek bir ağ kütüphanesi yok; bunu her sürümde testler doğruluyor (85 test, Windows ve Linux)
+- Çekirdekte sıfır bağımlılık, PyPI'de yayında: `pip install maskeli`
+
+[Repo](https://github.com/ahmettalha69/maskeli) · [PyPI](https://pypi.org/project/maskeli/)
+
 #### 🛵 [Motor çıkar mı?](https://ahmettalha69.github.io/motor-cikar-mi/)
 
 Kar ve fırtına günlerinde valilikler motokuryelerin trafiğe çıkışını yasaklıyor; duyurular 81 ayrı sitede dağınık. Bu açık kaynak sistem hepsini 15 dakikada bir tarıyor ve hangi ilde yasak ya da kar tatili olduğunu tek sayfada gösteriyor. Operasyon ekibi kullanıyor.
@@ -55,7 +67,9 @@ Kar ve fırtına günlerinde valilikler motokuryelerin trafiğe çıkışını y
 
 I work in last-mile delivery operations in Istanbul for e-commerce and retail brands: order tracking, courier coordination, SLA monitoring and reporting. I'm a self-taught Python developer who automates the repetitive parts of operations, and I'm moving toward data analytics and AI integration.
 
-**Featured:** [Motor çıkar mı?](https://ahmettalha69.github.io/motor-cikar-mi/) is an open-source tracker that scans all 81 Turkish governorships every 15 minutes and shows where motorcycle couriers are banned from traffic (snow, storms) and where schools are closed. It runs serverless on GitHub Actions and Pages and is used by an operations team.
+**Featured:** [maskeli](https://github.com/ahmettalha69/maskeli) masks Turkish personal data (KVKK) in Excel, Word, PowerPoint and PDF files locally, before they are sent to AI tools. It keeps the formatting intact, restores the real values in the AI's answer, never touches the network, and ships on PyPI with a drag-and-drop desktop app.
+
+[Motor çıkar mı?](https://ahmettalha69.github.io/motor-cikar-mi/) is an open-source tracker that scans all 81 Turkish governorships every 15 minutes and shows where motorcycle couriers are banned from traffic (snow, storms) and where schools are closed. It runs serverless on GitHub Actions and Pages and is used by an operations team.
 
 [Rastgele İstanbul](https://ahmettalha69.github.io/rastgele-istanbul/) is a morning bulletin for Istanbul's shore anglers: wind by the old fishermen's names, which spots are sheltered today, what's running this month, and legal size limits. It runs entirely in the browser on Open-Meteo's open data.
 
